@@ -6,8 +6,8 @@
 Hey, I'm Selim. I like figuring out why prices do what they do, and the more I dig the more it turns out to be probability wearing a suit. Right now that mostly means time series, a lot of simulation, and poking at models until I find the spot where they stop making sense.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.svg">
-  <img alt="Toolkit. Data: SQL / PostgreSQL, pandas, Polars. Models: statsmodels, scikit-learn, LightGBM, XGBoost, PyTorch. Underneath: Python, NumPy, SciPy, Jupyter, Git." src="assets/toolkit-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img alt="Toolkit. Data: SQL / PostgreSQL, pandas, Polars. Models: statsmodels, scikit-learn, LightGBM, XGBoost, PyTorch. Underneath: Python, NumPy, SciPy, Jupyter, Git." src="assets/stack-light.svg" width="100%">
 </picture>
 
 <p>
