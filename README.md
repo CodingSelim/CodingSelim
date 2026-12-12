@@ -13,5 +13,5 @@ Hey, I'm Selim. I like figuring out why prices do what they do, and the more I d
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg">
-  <img alt="Toolkit. Data: SQL / PostgreSQL, pandas, Polars. Models: statsmodels, scikit-learn, LightGBM, XGBoost, PyTorch. Underneath: Python, NumPy, SciPy, Jupyter, Git." src="assets/tools-light.svg" width="100%">
+  <img alt="Toolkit. Data: PostgreSQL, pandas, Polars. Models: statsmodels, scikit-learn, LightGBM, XGBoost, PyTorch. Runs on: Python, NumPy, SciPy, Jupyter, Git." src="assets/tools-light.svg" width="100%">
 </picture>
