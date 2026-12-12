@@ -79,6 +79,5 @@ Also merged in keras, nltk, folium and mopidy. Code reviews in arch, causalml, E
 ## 📊 GitHub
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=CodingSelim&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" alt="GitHub stats" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=CodingSelim&layout=compact&hide=typescript,javascript,html,css&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top languages" height="165" />
 </p>
