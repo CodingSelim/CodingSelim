@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Toolkit. Data: SQL / PostgreSQL, pandas, Polars. Models: statsmodels, scikit-learn, LightGBM, XGBoost, PyTorch. Underneath: Python, NumPy, SciPy, Jupyter, Git.">
+<style>
+.t{font:600 34px Georgia,'Times New Roman',serif;fill:#1f2328}
+.h{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#59636e}
+.l{font:16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#1f2328}
+.lg{fill:#9a6700}
+.pill{fill:#ffffff;stroke:#59636e;stroke-opacity:.55;stroke-width:1}
+.pg{stroke:#9a6700;stroke-opacity:1;stroke-width:1.5}
+.c{fill:none;stroke:#59636e;stroke-opacity:.3;stroke-width:1;stroke-dasharray:1;animation:draw 1.6s cubic-bezier(.22,1,.36,1) both}
+.cg{fill:none;stroke:#9a6700;stroke-width:2.2;stroke-dasharray:1;animation:draw 1.4s cubic-bezier(.22,1,.36,1) 1.3s both}
+.n{animation:fade .8s ease-out both}
+.base{stroke:#59636e;stroke-opacity:.35}
+@keyframes draw{from{stroke-dashoffset:1}}
+@keyframes fade{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<text class="t" x="40" y="52">Toolkit</text>
+<text class="h" x="430" y="66" text-anchor="end">data</text>
+<text class="h" x="770" y="66">models</text>
+<path class="c" pathLength="1" style="animation-delay:0.00s" d="M430,140.0 C600.0,140.0 600.0,100.0 770,100.0"/>
+<path class="c" pathLength="1" style="animation-delay:0.04s" d="M430,140.0 C600.0,140.0 600.0,144.0 770,144.0"/>
+<path class="c" pathLength="1" style="animation-delay:0.08s" d="M430,140.0 C600.0,140.0 600.0,188.0 770,188.0"/>
+<path class="c" pathLength="1" style="animation-delay:0.12s" d="M430,140.0 C600.0,140.0 600.0,232.0 770,232.0"/>
+<path class="c" pathLength="1" style="animation-delay:0.16s" d="M430,140.0 C600.0,140.0 600.0,276.0 770,276.0"/>
+<path class="c" pathLength="1" style="animation-delay:0.20s" d="M430,188.0 C600.0,188.0 600.0,100.0 770,100.0"/>
+<path class="c" pathLength="1" style="animation-delay:0.24s" d="M430,188.0 C600.0,188.0 600.0,144.0 770,144.0"/>
+<path class="c" pathLength="1" style="animation-delay:0.28s" d="M430,188.0 C600.0,188.0 600.0,188.0 770,188.0"/>
+<path class="c" pathLength="1" style="animation-delay:0.32s" d="M430,188.0 C600.0,188.0 600.0,232.0 770,232.0"/>
+<path class="c" pathLength="1" style="animation-delay:0.36s" d="M430,188.0 C600.0,188.0 600.0,276.0 770,276.0"/>
+<path class="c" pathLength="1" style="animation-delay:0.40s" d="M430,236.0 C600.0,236.0 600.0,100.0 770,100.0"/>
+<path class="c" pathLength="1" style="animation-delay:0.44s" d="M430,236.0 C600.0,236.0 600.0,144.0 770,144.0"/>
+<path class="c" pathLength="1" style="animation-delay:0.48s" d="M430,236.0 C600.0,236.0 600.0,232.0 770,232.0"/>
+<path class="c" pathLength="1" style="animation-delay:0.52s" d="M430,236.0 C600.0,236.0 600.0,276.0 770,276.0"/>
+<path class="cg" pathLength="1" d="M430,236.0 C600.0,236.0 600.0,188.0 770,188.0"/>
+<g class="n" style="animation-delay:0.00s"><rect class="pill" x="246.4" y="123.0" width="183.6" height="34" rx="17.0"/><text class="l" x="338.2" y="145.5" text-anchor="middle">SQL / PostgreSQL</text></g>
+<g class="n" style="animation-delay:0.06s"><rect class="pill" x="342.4" y="171.0" width="87.6" height="34" rx="17.0"/><text class="l" x="386.2" y="193.5" text-anchor="middle">pandas</text></g>
+<g class="n" style="animation-delay:0.12s"><rect class="pill pg" x="342.4" y="219.0" width="87.6" height="34" rx="17.0"/><text class="l lg" x="386.2" y="241.5" text-anchor="middle">Polars</text></g>
+<g class="n" style="animation-delay:0.18s"><rect class="pill" x="770" y="83.0" width="135.6" height="34" rx="17.0"/><text class="l" x="837.8" y="105.5" text-anchor="middle">statsmodels</text></g>
+<g class="n" style="animation-delay:0.24s"><rect class="pill" x="770" y="127.0" width="145.2" height="34" rx="17.0"/><text class="l" x="842.6" y="149.5" text-anchor="middle">scikit-learn</text></g>
+<g class="n" style="animation-delay:0.30s"><rect class="pill pg" x="770" y="171.0" width="106.8" height="34" rx="17.0"/><text class="l lg" x="823.4" y="193.5" text-anchor="middle">LightGBM</text></g>
+<g class="n" style="animation-delay:0.36s"><rect class="pill" x="770" y="215.0" width="97.2" height="34" rx="17.0"/><text class="l" x="818.6" y="237.5" text-anchor="middle">XGBoost</text></g>
+<g class="n" style="animation-delay:0.42s"><rect class="pill" x="770" y="259.0" width="97.2" height="34" rx="17.0"/><text class="l" x="818.6" y="281.5" text-anchor="middle">PyTorch</text></g>
+<line class="base" x1="40" y1="310" x2="1160" y2="310"/>
+<text class="h" x="40" y="340">underneath</text>
+<text class="l n" style="animation-delay:.9s" x="300.0" y="340" text-anchor="middle">Python</text>
+<text class="l n" style="animation-delay:.9s" x="515.0" y="340" text-anchor="middle">NumPy</text>
+<text class="l n" style="animation-delay:.9s" x="730.0" y="340" text-anchor="middle">SciPy</text>
+<text class="l n" style="animation-delay:.9s" x="945.0" y="340" text-anchor="middle">Jupyter</text>
+<text class="l n" style="animation-delay:.9s" x="1160.0" y="340" text-anchor="end">Git</text>
+</svg>
