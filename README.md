@@ -1,89 +1,84 @@
-# Selim Akl
+<h1 align="center">Selim Akl</h1>
+<h3 align="center">Aspiring Quantitative Researcher · Economics @ METU</h3>
 
-**Aspiring Quantitative Researcher** · Ankara, Türkiye
-
----
-
-I'm an Economics undergraduate at METU working toward a career in quantitative research. I contribute to open-source statistics, econometrics and quant finance libraries, mostly checking whether their numbers are actually right against closed forms, high-precision arithmetic and simulation, then fixing them when they aren't.
-
----
-## 🤝 Connect
-
-<p align="left">
-  <a href="https://github.com/CodingSelim" target="_blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="GitHub" height="28" width="36" />
-  </a>
-  &nbsp;
-  <a href="https://linkedin.com/in/Selim%20Akl" target="_blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="28" width="36" />
-  </a>
-  &nbsp;
-  <a href="https://kaggle.com/selimakl" target="_blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="Kaggle" height="28" width="36" />
-  </a>
-  &nbsp;
-  <a href="https://leetcode.com/SelimZ" target="_blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="LeetCode" height="28" width="36" />
-  </a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/selim-akl-ba70b7329/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://kaggle.com/selimakl"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+  <a href="https://leetcode.com/SelimZ"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="mailto:selimakl.inbox@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-📬 selimakl.inbox@gmail.com
+---
+
+## 👋 About
+
+- 🎓 First-year Economics student at Middle East Technical University, Ankara
+- 📐 Into financial mathematics, econometrics and probabilistic forecasting
+- 🔍 I go bug hunting in the Python stack quants lean on, from GARCH distributions to bond futures pricing, and send the fixes upstream
+- 🌍 Turkish, Arabic, English
 
 ---
 
 ## 📈 Open Source
 
-**Merged:** polars · statsmodels · linearmodels · POT · keras · nltk · folium · mopidy
+| Library | Area | Contribution | Status |
+|---|---|---|---|
+| [arch](https://github.com/bashtage/arch/pull/1061) | Volatility models | Closed-form Student's t moments | 🟡 In review |
+| [FinancePy](https://github.com/FinancePy-Org/FinancePy/pull/543) | Fixed income | Monthly rounding of CME conversion factors | 🟡 In review |
+| [vectorbt](https://github.com/polakowo/vectorbt/pull/946) | Backtesting | Deflated Sharpe ratio for a single trial | 🟡 In review |
+| [pytorch-forecasting](https://github.com/sktime/pytorch-forecasting/pull/2396) | Forecasting | Target scaling with `EncoderNormalizer` | 🟡 In review |
+| [linearmodels](https://github.com/bashtage/linearmodels/pull/859) | Econometrics | IV F tests with group dummies | 🟢 Merged |
+| [statsmodels](https://github.com/statsmodels/statsmodels/pull/9887) | Econometrics | Discrete-choice results with `full_output=0` | 🟢 Merged |
+| [polars](https://github.com/pola-rs/polars/pull/28235) | Data | Unbiased exponentially weighted variance | 🟢 Merged |
+| [POT](https://github.com/PythonOT/POT/pull/833) | Optimal transport | Label-aware domain adaptation cost | 🟢 Merged |
 
-**In review:** arch · FinancePy · vectorbt · pytorch-forecasting · pyfixest · scikit-learn
-
-**Reviewed fixes in:** arch · causalml · EconML · FinancePy · bt · skfolio · spreg · Riskfolio-Lib · statsmodels · cvxpy · QuantLib · gs-quant
+Also merged in keras, nltk, folium and mopidy. Code reviews in arch, causalml, EconML, FinancePy, bt, skfolio, spreg, Riskfolio-Lib, statsmodels, cvxpy, QuantLib and gs-quant.
 
 ---
 
 ## 🏆 Competitions
 
-- Kaggle March Machine Learning Mania 2026: **407 / 3,462**
-- Kaggle Fake or Real, The Impostor Hunt (ESA): **94 / 992**
-- Economics World Cup 2025: **Global Finalist**
+| Competition | Result |
+|---|---|
+| Kaggle: March Machine Learning Mania 2026 | 407 / 3,462 |
+| Kaggle: Fake or Real, The Impostor Hunt (ESA) | 94 / 992, top 10% |
+| Economics World Cup 2025 | Global finalist, top 100 of 1,000+ schools |
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Toolkit
 
-### Quant, Statistics & Machine Learning
-<p align="left">
-  <img src="https://cdn.simpleicons.org/scipy" alt="SciPy" width="40" height="40" title="SciPy" />
-  <img src="https://cdn.simpleicons.org/polars" alt="Polars" width="40" height="40" title="Polars" />
-  <img src="https://skillicons.dev/icons?i=pytorch" alt="PyTorch" width="40" height="40" title="PyTorch" />
-  <img src="https://skillicons.dev/icons?i=scikitlearn" alt="scikit-learn" width="40" height="40" title="scikit-learn" />
-  <img src="https://cdn.simpleicons.org/huggingface" alt="Hugging Face" width="40" height="40" title="Hugging Face" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" width="40" height="40" title="NumPy" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas" width="40" height="40" title="Pandas" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" width="40" height="40" title="Matplotlib" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" alt="Jupyter" width="40" height="40" title="Jupyter" />
-</p>
-
-### Languages
+**Quant & statistics**
 <p align="left">
   <img src="https://skillicons.dev/icons?i=py" alt="Python" width="40" height="40" title="Python" />
-  <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="40" height="40" title="JavaScript" />
-  <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" width="40" height="40" title="TypeScript" />
-  <img src="https://skillicons.dev/icons?i=bash" alt="Bash" width="40" height="40" title="Bash" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" width="40" height="40" title="NumPy" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40" title="pandas" />
+  <img src="https://cdn.simpleicons.org/polars" alt="Polars" width="40" height="40" title="Polars" />
+  <img src="https://cdn.simpleicons.org/scipy" alt="SciPy" width="40" height="40" title="SciPy" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" width="40" height="40" title="Matplotlib" />
 </p>
 
-### Infrastructure & Tools
+**Machine learning**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=docker" alt="Docker" width="40" height="40" title="Docker" />
-  <img src="https://skillicons.dev/icons?i=linux" alt="Linux" width="40" height="40" title="Linux" />
-  <img src="https://skillicons.dev/icons?i=git" alt="Git" width="40" height="40" title="Git" />
+  <img src="https://skillicons.dev/icons?i=scikitlearn" alt="scikit-learn" width="40" height="40" title="scikit-learn" />
+  <img src="https://skillicons.dev/icons?i=pytorch" alt="PyTorch" width="40" height="40" title="PyTorch" />
+  <img src="https://cdn.simpleicons.org/huggingface" alt="Hugging Face" width="40" height="40" title="Hugging Face" />
+</p>
+
+**Workflow**
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" alt="Jupyter" width="40" height="40" title="Jupyter" />
   <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" width="40" height="40" title="PostgreSQL" />
+  <img src="https://skillicons.dev/icons?i=git" alt="Git" width="40" height="40" title="Git" />
+  <img src="https://skillicons.dev/icons?i=linux" alt="Linux" width="40" height="40" title="Linux" />
+  <img src="https://skillicons.dev/icons?i=docker" alt="Docker" width="40" height="40" title="Docker" />
 </p>
 
 ---
 
-## 📊 Most Used Languages
+## 📊 GitHub
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=CodingSelim&show_icons=true&locale=en&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Most Used Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=CodingSelim&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" alt="GitHub stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=CodingSelim&layout=compact&hide=typescript,javascript,html,css&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top languages" height="165" />
 </p>
