@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img alt="Selim Akl, over a fan of simulated price paths" src="assets/header-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/paths-dark.svg">
+  <img alt="Selim Akl, over a fan of simulated price paths" src="assets/paths-light.svg" width="100%">
 </picture>
 
 Hey, I'm Selim. I like figuring out why prices do what they do, and the more I dig the more it turns out to be probability wearing a suit. Right now that mostly means time series, a lot of simulation, and poking at models until I find the spot where they stop making sense.
