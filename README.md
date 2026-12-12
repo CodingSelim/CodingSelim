@@ -1,14 +1,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img alt="Selim Akl. Economics, METU, Ankara. A fan of simulated price paths." src="assets/header-light.svg" width="100%">
+  <img alt="Selim Akl, over a fan of simulated price paths" src="assets/header-light.svg" width="100%">
 </picture>
 
-I study economics at METU in Ankara. Most of my free time goes into the maths underneath markets: how prices move, how risk gets measured, and how much of a model is still standing once real data hits it.
+Hey, I'm Selim. I like figuring out why prices do what they do, and the more I dig the more it turns out to be probability wearing a suit. Right now that mostly means time series, a lot of simulation, and poking at models until I find the spot where they stop making sense.
 
-**Studying:** calculus and econometrics<br>
-**Reading into:** financial mathematics and probabilistic forecasting<br>
-**Off screen:** drums, skiing, lifting, hiking
-
-[LinkedIn](https://www.linkedin.com/in/selim-akl-ba70b7329/) · [Kaggle](https://kaggle.com/selimakl) · [Email](mailto:selimakl.inbox@gmail.com)
-
-<sub>The header is 40 simulated geometric Brownian motion paths with seed 2026. The shaded band is the 5–95% range across paths, the dashed line is the median.</sub>
+<p>
+  <a href="https://www.linkedin.com/in/selim-akl-ba70b7329/"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" alt="LinkedIn" width="26" height="26"></a>&nbsp;&nbsp;
+  <a href="https://kaggle.com/selimakl"><img src="https://cdn.simpleicons.org/kaggle/20BEFF" alt="Kaggle" width="26" height="26"></a>&nbsp;&nbsp;
+  <a href="mailto:selimakl.inbox@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" alt="Email" width="26" height="26"></a>
+</p>
