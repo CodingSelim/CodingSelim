@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/paths-dark.svg">
-  <img alt="Selim Akl, over a fan of simulated price paths" src="assets/paths-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/fan-dark.svg">
+  <img alt="Selim Akl, over a fan of simulated price paths and their terminal distribution" src="assets/fan-light.svg" width="100%">
 </picture>
 
 <p align="right">
